@@ -1,13 +1,12 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
+:root {
+    --primary-orange: #F97316;
+    --dark-blue-black: #0F172A;
+    --light-gray-bg: #F8FAFC;
+    --white: #FFFFFF;
+    --muted-text: #64748B;
+  }
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light-gray-bg);
+    color: var(--dark-blue-black);
+  }
