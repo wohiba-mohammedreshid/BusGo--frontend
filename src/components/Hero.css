@@ -2,55 +2,43 @@
 
 /* Hero Section */
 .hero {
+  background: linear-gradient(135deg, #0F172A, #1E293B); /* Subtle gradient */
+  color: var(--white);
+  padding: 6rem 2rem;
   text-align: center;
-  padding: 4rem 2rem;
-  background-color: var(--light-gray-bg);
 }
 
-/* Hero Text */
-.hero-text h1 {
-  font-size: 2.5rem;
-  font-weight: 600;
+/* Hero Content */
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
   margin-bottom: 1rem;
-  color: var(--dark-blue-black);
+  line-height: 1.2;
 }
 
-.hero-text p {
+.hero p {
   font-size: 1.25rem;
   color: var(--muted-text);
   margin-bottom: 2rem;
 }
 
-/* Search Card */
-.search-card {
-  background-color: var(--white);
-  padding: 2rem;
-  border-radius: 16px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  max-width: 600px;
-  margin: 2rem auto;
+/* Hero Buttons */
+.hero-buttons {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   gap: 1rem;
+  margin-top: 2rem;
 }
 
-.search-card input {
-  padding: 0.75rem;
-  border: 1px solid var(--muted-text);
-  border-radius: 8px;
-  font-size: 1rem;
-  outline: none;
-  transition: border-color 0.3s ease;
-}
-
-.search-card input:focus {
-  border-color: var(--primary-orange);
-}
-
-.search-card button {
+.btn-primary {
   background-color: var(--primary-orange);
   color: var(--white);
-  padding: 0.75rem;
+  padding: 0.75rem 2rem;
   border: none;
   border-radius: 8px;
   font-size: 1rem;
@@ -59,27 +47,48 @@
   transition: background-color 0.3s ease;
 }
 
-.search-card button:hover {
+.btn-primary:hover {
   background-color: #e65a0e; /* Slightly darker orange */
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--white);
+  padding: 0.75rem 2rem;
+  border: 2px solid var(--white);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
 }
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .hero-text h1 {
+  .hero {
+    padding: 4rem 1rem;
+  }
+
+  .hero h1 {
     font-size: 2rem;
   }
 
-  .hero-text p {
+  .hero p {
     font-size: 1rem;
   }
 
-  .search-card {
-    padding: 1.5rem;
+  .hero-buttons {
+    flex-direction: column;
+    gap: 0.5rem;
   }
 
-  .search-card input,
-  .search-card button {
-    padding: 0.5rem;
-    font-size: 0.875rem;
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    padding: 0.75rem;
   }
 }

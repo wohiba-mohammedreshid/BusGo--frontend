@@ -7,53 +7,55 @@
   text-align: center;
 }
 
-/* Features Heading */
-.features h2 {
-  font-size: 2rem;
-  font-weight: 600;
-  margin-bottom: 2rem;
-  color: var(--dark-blue-black);
-}
-
-/* Features Grid Layout */
+/* Features Grid */
 .features-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 2rem;
-  max-width: 1200px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
 /* Feature Card */
 .feature-card {
-  padding: 1.5rem;
-  border-radius: 12px;
-  background-color: var(--light-gray-bg);
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 16px; /* Rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Soft shadow */
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .feature-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  display: block;
 }
 
 .feature-card h3 {
   font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 1rem;
   color: var(--dark-blue-black);
+  margin: 0;
 }
 
-.feature-card p {
-  font-size: 1rem;
-  color: var(--muted-text);
+/* Social Proof */
+.social-proof {
+  background-color: var(--light-gray-bg);
+  padding: 3rem 2rem;
+  text-align: center;
 }
 
-/* Feature Icons */
-.feature-icon {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  color: var(--primary-orange);
+.social-proof-text {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--dark-blue-black);
+  font-style: italic;
+  max-width: 600px;
+  margin: 0 auto;
 }
 
 /* Responsive Design */
@@ -62,24 +64,11 @@
     padding: 2rem 1rem;
   }
 
-  .features h2 {
-    font-size: 1.75rem;
-  }
-
   .features-grid {
     grid-template-columns: 1fr;
-    gap: 1.5rem;
   }
 
-  .feature-card {
-    padding: 1rem;
-  }
-
-  .feature-card h3 {
-    font-size: 1.1rem;
-  }
-
-  .feature-card p {
-    font-size: 0.9rem;
+  .social-proof-text {
+    font-size: 1.25rem;
   }
 }

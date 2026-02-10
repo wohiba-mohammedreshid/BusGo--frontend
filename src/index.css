@@ -1,12 +1,54 @@
-:root {
-    --primary-orange: #F97316;
-    --dark-blue-black: #0F172A;
-    --light-gray-bg: #F8FAFC;
-    --white: #FFFFFF;
-    --muted-text: #64748B;
-  }
-  body {
-    font-family: 'Inter', sans-serif;
-    background-color: var(--light-gray-bg);
-    color: var(--dark-blue-black);
-  }
+
+  :root {
+  /* Color Palette */
+  --primary: #1E88E5;
+  --secondary: #FFC107;
+  --success: #4CAF50;
+  --danger: #E53935;
+  --dark-text: #263238;
+  --background: #F5F7FA;
+  --white: #FFFFFF;
+  --border: #E0E0E0;
+}
+
+/* Base Styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background);
+  color: var(--dark-text);
+  margin: 0;
+}
+
+/* Buttons */
+button, .btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: #1976D2;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+/* Cards */
+.card {
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+}

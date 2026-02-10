@@ -1,0 +1,24 @@
+.admin-page {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.admin-page label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+.admin-page input, .admin-page select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.status {
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 0.5rem;
+}

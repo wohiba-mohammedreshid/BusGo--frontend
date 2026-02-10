@@ -1,0 +1,34 @@
+.tracking-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.controls select, .controls input {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.map-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.map-card img {
+  width: 100%;
+  display: block;
+}
+
+.status-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.2rem;
+}

@@ -1,29 +1,17 @@
-import React  from 'react';
+import React from 'react';
 import { Routes, Route } from 'react-router-dom';
-import Navbar from './components/Navbar';
+import LandingPage from './components/LandingPage';
+import BusTracking from './pages/BusTracking';
+import Login from './pages/Login';
+import AdminDashboard from './pages/AdminDashboard';
 
-function Home() {
+export default function App() {
   return (
-    <div style={{ padding: '40px' }}>
-      <h1>Welcome to BusGo 🚌</h1>
-      <p>Book bus tickets easily and fast.</p>
-    </div>
+    <Routes>
+      <Route path="/" element={<LandingPage />} />
+      <Route path="/track" element={<BusTracking />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/admin" element={<AdminDashboard />} />
+    </Routes>
   );
 }
-
-function App() {
-  return (
-    <>
-      <Navbar />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/routes" element={<div>Routes Page</div>} />
-        <Route path="/operators" element={<div>Operators Page</div>} />
-        <Route path="/help" element={<div>Help Page</div>} />
-        <Route path="/login" element={<div>Login Page</div>} />
-      </Routes>
-    </>
-  );
-}
-
-export default App;
